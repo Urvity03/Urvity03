@@ -40,7 +40,7 @@ My goal is to grow as a **Machine Learning Engineer with a focus on NLP and Gene
 
 ### Explore my work, projects, skills & journey
 
-<a href="https://portfolio-mu-rouge-31.vercel.app/">
+<a href="https://urvityagipersonal-website.vercel.app/">
 <img src="https://img.shields.io/badge/Visit_My_Portfolio-FF69B4?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
