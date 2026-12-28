@@ -4,11 +4,11 @@
 
 ### AI & ML Undergraduate | Aspiring Machine Learning Engineer focused on NLP
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&pause=1200\&center=true\&vCenter=true\&width=750\&lines=Artificial+Intelligence+%26+Machine+Learning;Machine+Learning+%7C+NLP+%7C+Generative+AI;Deep+Learning+%7C+Computer+Vision;Open+Source+Contributor;Building+Intelligent+AI+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1200&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+%26+Machine+Learning;Machine+Learning+%7C+NLP+%7C+Generative+AI;Deep+Learning+%7C+Computer+Vision;Open+Source+Contributor;Building+Intelligent+AI+Systems)](https://git.io/typing-svg)
 
 <br>
 
-<a href="https://portfolio-mu-rouge-31.vercel.app/">
+<a href="https://urvityagipersonal-website.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-FF69B4?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
@@ -186,7 +186,7 @@ class UrviTyagi:
 
 <div align="center">
 
-<a href="https://portfolio-mu-rouge-31.vercel.app/">
+<a href="https://urvityagipersonal-website.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-FF69B4?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
